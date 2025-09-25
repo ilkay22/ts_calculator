@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "allowJs": false,
+    "noEmit": true,
+    "strict": true
+  },
+  "exclude": [
+    "**/*.js"
+  ]
+}
